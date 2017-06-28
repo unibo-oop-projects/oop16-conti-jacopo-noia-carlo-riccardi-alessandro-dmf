@@ -1,0 +1,14 @@
+src/view/SceneSetting.java:49:	Avoid printStackTrace(); use a logger call instead.
+src/view/SceneSetting.java:83:	Avoid printStackTrace(); use a logger call instead.
+src/view/SceneSetting.java:98:	Avoid printStackTrace(); use a logger call instead.
+src/view/SetupView.java:111:	Avoid printStackTrace(); use a logger call instead.
+src/view/add/AddGraphic.java:84:	The constructor with 3 parameters has an NCSS line count of 130
+src/view/general/DialogPreviewIO.java:84:	The method createDialogDress() has an NCSS line count of 212
+src/view/general/DialogPreviewIO.java:203:	Avoid printStackTrace(); use a logger call instead.
+src/view/general/DialogPreviewIO.java:256:	Do not add empty strings
+src/view/general/DialogPreviewIO.java:271:	Do not add empty strings
+src/view/general/DialogPreviewIO.java:465:	The method createDialogOutfit() has an NCSS line count of 112
+src/view/general/GeneralObjectFx.java:212:	Avoid printStackTrace(); use a logger call instead.
+src/view/general/GeneralObjectFx.java:329:	Avoid printStackTrace(); use a logger call instead.
+src/view/general/GeneralObjectFx.java:439:	Avoid printStackTrace(); use a logger call instead.
+src/view/general/GeneralObjectFx.java:524:	Avoid printStackTrace(); use a logger call instead.
