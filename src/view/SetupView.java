@@ -27,7 +27,6 @@ import view.user.UserGraphic;
  * Initialization of the view and managing of the screen queue.
  *
  */
-@SuppressWarnings("restriction") //for the library com.sun.javafx.application.PlatformImpl 
 public class SetupView {
 
     private final Controller controller;

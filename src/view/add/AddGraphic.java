@@ -81,7 +81,7 @@ public class AddGraphic extends ProgramUIImpl implements UI {
      *            a reference of the instance of the class SetupView that permit
      *            to manage the important thing of the view, like
      */
-    public AddGraphic(final SceneSetting environment, final Controller controller, final SetupView setup) { //NOPMD
+    public AddGraphic(final SceneSetting environment, final Controller controller, final SetupView setup) { 
         super(environment, controller, setup, ACTUALSCREEN);
         this.getSceneSetting().loadScreen(ACTUALSCREEN, this);
         super.getBtnAdd().setStyle("-fx-background-image: url('/images/add.png');");

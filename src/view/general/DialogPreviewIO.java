@@ -81,7 +81,7 @@ public class DialogPreviewIO {
      *            of the specific graphic that permit to refresh the screen when
      *            you do a update or delete
      */
-    public void createDialogDress(final Window owner, final Dress dress, final Controller controller, final UI ui) { // NOPMD
+    public void createDialogDress(final Window owner, final Dress dress, final Controller controller, final UI ui) {
         final File[] imgFile = { dress.getImage() };
         Image[] imgItem = new Image[1];
         ImageView imvItem;
@@ -253,7 +253,7 @@ public class DialogPreviewIO {
 
         /* Size_______________ */
         final int size = dress.getSize();
-        final String sizeString = size == -1 ? "" : "" + size; // NOPMD
+        final String sizeString = size == -1 ? "" : "" + size; 
         final Text txtSize = new Text("Size");
         txfSize = new TextField(sizeString);
         final StackPane pnlSizeTitle = new StackPane();
@@ -268,7 +268,7 @@ public class DialogPreviewIO {
 
         /* Price_______________ */
         final double price = dress.getPrice();
-        final String priceString = price == -1.0 ? "" : "" + price; // NOPMD
+        final String priceString = price == -1.0 ? "" : "" + price; // //
         final Text txtPrice = new Text("Price");
         txfPrice = new TextField(priceString);
         final StackPane pnlPriceTitle = new StackPane();
@@ -462,7 +462,7 @@ public class DialogPreviewIO {
      *            of the specific graphic that permit to refresh the screen when
      *            you do a update or delete
      */
-    public void createDialogOutfit(final Window owner, final Outfits outfit, final Controller controller, final UI ui) { // NOPMD
+    public void createDialogOutfit(final Window owner, final Outfits outfit, final Controller controller, final UI ui) { // //
         final Category[] allCat = Category.values();
         final Map<Category, Dress> outfitItems = new HashMap<>();
 
